@@ -1,0 +1,16 @@
+Langchain-core
+Langchain
+Python-dotenv
+Streamlit
+fastapi
+uvicorn
+Langchain_community
+langchain_google_genai
+sse_starlette
+ipykernel
+pypdf
+chromadb
+faiss-cpu
+sentence-transformers
+duckduckgo-search
+ddgs

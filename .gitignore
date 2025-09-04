@@ -1,0 +1,67 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------
+# Environment / Dependencies
+# -------------------------
+.env
+venv/
+.venv/
+env/
+ENV/
+*.venv
+*.env
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/
+
+# -------------------------
+# FastAPI / Uvicorn
+# -------------------------
+*.sqlite3
+*.db
+
+# -------------------------
+# Chroma / FAISS Vector DBs
+# -------------------------
+chroma_db/
+chroma_db/*
+faiss_index/
+faiss_index/*
+*.faiss
+*.npy
+
+# -------------------------
+# Other Cache
+# -------------------------
+*.cache
+.cache/
+__pycache__/
+*.pytest_cache/
